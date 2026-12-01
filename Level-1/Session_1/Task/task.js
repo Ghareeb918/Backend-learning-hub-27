@@ -36,7 +36,8 @@ console.log(typeof deliveryAddress)
 // ==========================================
 // 3️⃣ Type Conversion & Coercion
 // ==========================================
-console.log(Number("85")+15+Number(true))
+var eq=Number("85")+15+true
+console.log(eq)
 
 
 // ==========================================
